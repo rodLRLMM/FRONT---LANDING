@@ -5,5 +5,6 @@ import { defineConfig } from "vite"
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: '/FRONT---LANDING/',
   resolve: { alias: { "@": path.resolve(__dirname, "./src") } },
 })
